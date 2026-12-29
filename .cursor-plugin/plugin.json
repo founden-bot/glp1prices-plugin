@@ -1,0 +1,31 @@
+{
+  "name": "glp1prices",
+  "displayName": "GLP1Prices.co",
+  "version": "1.0.0",
+  "description": "Today's US and Canadian cash prices of GLP-1 medicines (Zepbound, Wegovy, Ozempic, Mounjaro, compounded tirzepatide and semaglutide): by dose and state, with fees counted in, codes, and HSA or FSA terms. Read-only, no account.",
+  "author": {
+    "name": "GLP1Prices.co",
+    "email": "hello@glp1prices.co"
+  },
+  "homepage": "https://glp1prices.co/developers/connector",
+  "repository": "https://github.com/founden-bot/glp1prices-plugin",
+  "license": "MIT",
+  "keywords": [
+    "glp-1",
+    "prices",
+    "zepbound",
+    "wegovy",
+    "ozempic",
+    "mounjaro",
+    "tirzepatide",
+    "semaglutide",
+    "health costs",
+    "price comparison",
+    "hsa",
+    "fsa",
+    "telehealth",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
