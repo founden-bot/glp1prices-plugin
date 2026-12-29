@@ -1,0 +1,14 @@
+{
+  "name": "glp1prices",
+  "owner": {
+    "name": "GLP1Prices.co",
+    "email": "hello@glp1prices.co"
+  },
+  "plugins": [
+    {
+      "name": "glp1prices",
+      "source": "./",
+      "description": "Today's US and Canadian cash prices of GLP-1 medicines, by dose and state, fees counted in. Read-only, no account."
+    }
+  ]
+}
