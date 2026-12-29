@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "glp1prices": {
+      "type": "http",
+      "url": "https://glp1prices.co/api/mcp/grok"
+    }
+  }
+}
