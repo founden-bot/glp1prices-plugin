@@ -18,6 +18,9 @@ Covers Zepbound, Wegovy, Ozempic, Mounjaro, Foundayo, Glemway, and compounded ti
 Server: `https://glp1prices.co/api/mcp/grok` (Streamable HTTP). No account and no key.
 
 - **Grok Bot and Cursor:** add this plugin, or add the server address above.
+- **Grok:** Settings, Connect Apps, then "Add a custom connector" at the end of the list. Paste the server address.
+- **Claude:** the connectors page, "+ Add", "Add custom connector", with `https://glp1prices.co/api/mcp/claude` and no sign-in.
+- **Perplexity:** Plugins, "Add custom", "Add MCP connector", Remote, with `https://glp1prices.co/api/mcp/perplexity` and no authentication.
 - **Claude Code:** `claude mcp add --transport http glp1prices https://glp1prices.co/api/mcp/claude`
 - **OpenClaw:** the skill in [`openclaw/glp1-prices`](openclaw/glp1-prices/SKILL.md), which needs only `curl`.
 - **Anything else that takes a remote MCP server:** paste the address, with your assistant's name as the last part.
