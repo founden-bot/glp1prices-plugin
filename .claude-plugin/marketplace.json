@@ -1,5 +1,6 @@
 {
   "name": "glp1prices",
+  "description": "GLP1Prices.co's own plugin: what GLP-1 medicines cost without insurance today.",
   "owner": {
     "name": "GLP1Prices.co",
     "email": "hello@glp1prices.co"
