@@ -19,6 +19,7 @@ Server: `https://glp1prices.co/api/mcp/grok` (Streamable HTTP). No account and n
 
 - **Grok Bot and Cursor:** add this plugin, or add the server address above.
 - **Claude Code:** `claude mcp add --transport http glp1prices https://glp1prices.co/api/mcp/claude`
+- **OpenClaw:** the skill in [`openclaw/glp1-prices`](openclaw/glp1-prices/SKILL.md), which needs only `curl`.
 - **Anything else that takes a remote MCP server:** paste the address, with your assistant's name as the last part.
 
 ## Tools
